@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Les 2 Gourmands | Luxury French Dining | Black, Purple, Gold</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <a href="#home" class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></a>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <h1>Les 2 <span class="accent">Gourmands</span></h1>
+                <p class="tagline">Luxury French Bistro</p>
+            </div>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#story">Our Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#reservation" class="btn-res-nav">Book Table</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content fade-in">
+            <h2>Indulge in Regal French Flavors</h2>
+            <p>An exquisite culinary journey where tradition meets modern luxury.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn btn-primary">Discover Our Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Make a Reservation</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="story">
+        <div class="container grid-2">
+            <div class="story-img fade-in-left">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&h=800&q=80" alt="Restaurant Ambiance">
+            </div>
+            <div class="story-text fade-in-right">
+                <span class="sub-title">Notre Histoire</span>
+                <h3>A Legacy of Taste</h3>
+                <p>Founded by two visionary friends, Jean-Pierre and Marc, "Les 2 Gourmands" is an opulent celebration of authentic French flavors. We sourcing only the finest, rarest ingredients, crafting traditional recipes with a prestigious touch. Every dish is a royal tribute to the art of cuisine and the joy of shared luxury.</p>
+                <a href="#gallery" class="link-more">View Our Space <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container text-center fade-in">
+            <span class="sub-title">La Carte Royale</span>
+            <h3>Culinary Masterpieces</h3>
+            
+            <div class="menu-grid">
+                <div class="menu-category">
+                    <h4>Les Entrées / <span class="small-text">Starters</span></h4>
+                    <div class="menu-item">
+                        <div class="item-head">
+                            <h5>Soupe à l'Oignon</h5>
+                            <span class="price">$25</span>
+                        </div>
+                        <p>Classic French onion soup, rich beef broth, Gruyère crouton.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-head">
+                            <h5>Foie Gras Prestige</h5>
+                            <span class="price">$38</span>
+                        </div>
+                        <p>Homemade duck foie gras terrine, fig chutney, gold-dusted brioche.</p>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h4>Les Plats / <span class="small-text">Mains</span></h4>
+                    <div class="menu-item">
+                        <div class="item-head">
+                            <h5>Coq au Vin Grand Cru</h5>
+                            <span class="price">$55</span>
+                        </div>
+                        <p>Slow-braised chicken, premium red wine, wild mushrooms.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-head">
+                            <h5>Royal Duck Confit</h5>
+                            <span class="price">$60</span>
+                        </div>
+                        <p>Crispy duck leg, Sarladaise potatoes, truffle garlic sauce.</p>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h4>Les Desserts / <span class="small-text">Desserts</span></h4>
+                    <div class="menu-item">
+                        <div class="item-head">
+                            <h5>Gold Tarte Tatin</h5>
+                            <span class="price">$22</span>
+                        </div>
+                        <p>Upside-down caramelized apple tart, gold flake vanilla ice cream.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-head">
+                            <h5>Crème Brûlée Violette</h5>
+                            <span class="price">$20</span>
+                        </div>
+                        <p>Classic vanilla custard, violet-infused sugar crust.</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn btn-secondary mt-2">View Full Menu (PDF)</a>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container text-center fade-in">
+            <span class="sub-title">A Visual Feast</span>
+            <h3>The Art of Dining</h3>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&h=400&q=80" alt="Dish 1">
+                <img src="https://images.unsplash.com/photo-1598511726623-d734e56598c8?auto=format&fit=crop&w=600&h=400&q=80" alt="Dish 2">
+                <img src="https://images.unsplash.com/photo-1560624052-449f5ddf0c31?auto=format&fit=crop&w=600&h=400&q=80" alt="Restaurant Interior">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&h=400&q=80" alt="Dining Table">
+                <img src="https://images.unsplash.com/photo-1587314202583-3645eaf3b03e?auto=format&fit=crop&w=600&h=400&q=80" alt="Dessert Plating">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&h=400&q=80" alt="Gourmet Food">
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="reservation">
+        <div class="container text-center fade-in">
+            <span class="sub-title">Secure Your Place</span>
+            <h3>Book Your Regal Table</h3>
+            <p>For parties larger than 6, please call our concierge directly.</p>
+            <form>
+                <div class="form-grid">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <input type="date" required>
+                    <input type="time" required>
+                    <select required>
+                        <option value="" disabled selected>Number of Guests</option>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5">5 People</option>
+                        <option value="6">6 People</option>
+                    </select>
+                </div>
+                <textarea placeholder="Special Requests (Optional)" rows="4"></textarea>
+                <button type="submit" class="btn btn-primary">Request Reservation</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container grid-3">
+            <div class="footer-about">
+                <h4>Les 2 Gourmands</h4>
+                <p>An opulent French dining experience in a charmingly prestigious setting.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Rue de Prestige, Paris, France</p>
+                <p><i class="fas fa-phone"></i> +33 1 23 45 67 89</p>
+                <p><i class="fas fa-envelope"></i> royal@les2gourmands.com</p>
+            </div>
+            <div class="footer-hours">
+                <h4>Opening Hours</h4>
+                <p>Mon - Fri: 12:00 PM - 11:00 PM</p>
+                <p>Sat: 11:30 AM - 12:00 AM</p>
+                <p>Sun: 11:30 AM - 10:00 PM</p>
+            </div>
+        </div>
+        <div class="container copyright text-center">
+            <p>&copy; 2026 Les 2 Gourmands. A Royal Culinary Experience.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

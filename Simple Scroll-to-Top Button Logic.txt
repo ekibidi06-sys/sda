@@ -1,0 +1,22 @@
+// Simple Scroll-to-Top Button Logic
+const scrollTopBtn = document.getElementById('scrollTop');
+
+window.onscroll = function() {
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        scrollTopBtn.classList.add('show');
+    } else {
+        scrollTopBtn.classList.remove('show');
+    }
+};
+
+// Simple Mobile Menu Toggle
+const mobileMenu = document.getElementById('mobile-menu');
+const navMenu = document.getElementById('nav-menu');
+
+if (mobileMenu) {
+    mobileMenu.addEventListener('click', () => {
+        // Toggle mobile menu visibility (needs additional CSS/JS to work perfectly)
+        console.log('Mobile Menu Clicked!'); 
+        // navMenu.classList.toggle('active');
+    });
+}
